@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tugas 11: FoodOrder - Muhammad Hisyam Nurdy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <nav class="nav-bar">
+    <a href="../index.html" class="nav-btn">Beranda</a>
+    <a href="../tugas-01/index.html" class="nav-btn">Tugas 1</a>
+    <a href="../tugas-02/index.html" class="nav-btn">Tugas 2</a>
+    <a href="../tugas-03/index.html" class="nav-btn">Tugas 3</a>
+    <a href="../tugas-04/index.html" class="nav-btn">Tugas 4</a>
+    <a href="../tugas-05/index.html" class="nav-btn">Tugas 5</a>
+    <a href="../tugas-06/index.html" class="nav-btn">Tugas 6</a>
+    <a href="../quiz-01/index.html" class="nav-btn">Quiz 1</a>
+    <a href="../ets/index.html" class="nav-btn">ETS</a>
+    <a href="../tugas-07/index.html" class="nav-btn">Tugas 7</a>
+    <a href="../tugas-08/index.html" class="nav-btn">Tugas 8</a>
+    <a href="../tugas-09/index.html" class="nav-btn highlight">Tugas 9</a>
+    <a href="../tugas-11/index.html" class="nav-btn">Tugas 11</a>
+  </nav>
+  <main class="main-wrapper">
+    <a class="back-link" href="../index.html">&larr; Kembali ke daftar tugas</a>
+    <section class="docs-section" id="tugas11">
+      <div class="docs-header">
+        <div>
+          <div class="section-title title-dark" style="margin-bottom: 0.2rem;">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 8H6"></path>
+              <circle cx="10" cy="21" r="1"></circle>
+              <circle cx="19" cy="21" r="1"></circle>
+            </svg>
+            <span>Dokumentasi Tugas 11: FoodOrder</span>
+          </div>
+          <p class="docs-subtitle">Aplikasi pemesanan makanan Android dengan Kotlin, Jetpack Compose, Material Design 3, StateFlow, dan Navigation Compose</p>
+        </div>
+      </div>
+
+      <div class="case-study-box">
+        <h4>Gambaran Umum</h4>
+        <p>FoodOrder adalah aplikasi pemesanan makanan dengan alur dari menjelajahi menu sampai konfirmasi pesanan. Pengguna dapat mencari dan memfilter menu, melihat detail produk, mengelola favorit dan keranjang, lalu memilih alamat pengiriman serta metode pembayaran.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h5>🏠 Beranda & pencarian</h5>
+          <p>Menampilkan rekomendasi makanan, pencarian, filter kategori, dan akses cepat ke keranjang.</p>
+        </article>
+        <article class="feature-card">
+          <h5>🍽️ Detail & favorit</h5>
+          <p>Memperlihatkan deskripsi, rating, harga, pilihan jumlah pesanan, serta daftar menu favorit.</p>
+        </article>
+        <article class="feature-card">
+          <h5>🛒 Keranjang & checkout</h5>
+          <p>Mengelola jumlah item dan total harga, kemudian mengonfirmasi alamat serta metode pembayaran.</p>
+        </article>
+        <article class="feature-card">
+          <h5>✅ Pesanan & profil</h5>
+          <p>Memberi konfirmasi setelah checkout dan menyediakan profil serta riwayat pesanan pengguna.</p>
+        </article>
+      </div>
+
+      <h4 style="font-size: 0.95rem; font-weight: 800; color: #0f172a; margin-bottom: 0.8rem;">Preview Antarmuka</h4>
+      <div class="foodorder-gallery">
+        <figure class="foodorder-shot">
+          <img src="assets/foodorder/home.png" alt="Beranda FoodOrder dengan pencarian dan rekomendasi menu" loading="lazy" />
+          <figcaption>Beranda & Rekomendasi</figcaption>
+        </figure>
+        <figure class="foodorder-shot">
+          <img src="assets/foodorder/detail.png" alt="Detail makanan, rating, dan pengaturan jumlah pesanan" loading="lazy" />
+          <figcaption>Detail Makanan</figcaption>
+        </figure>
+        <figure class="foodorder-shot">
+          <img src="assets/foodorder/favorites.png" alt="Daftar makanan favorit" loading="lazy" />
+          <figcaption>Menu Favorit</figcaption>
+        </figure>
+        <figure class="foodorder-shot">
+          <img src="assets/foodorder/profile.png" alt="Profil pengguna dan riwayat pesanan" loading="lazy" />
+          <figcaption>Profil Pengguna</figcaption>
+        </figure>
+        <figure class="foodorder-shot">
+          <img src="assets/foodorder/checkout.png" alt="Form alamat pengiriman dan metode pembayaran" loading="lazy" />
+          <figcaption>Pengiriman & Pembayaran</figcaption>
+        </figure>
+        <figure class="foodorder-shot">
+          <img src="assets/foodorder/success.png" alt="Konfirmasi pesanan berhasil" loading="lazy" />
+          <figcaption>Pesanan Berhasil</figcaption>
+        </figure>
+      </div>
+
+      <div class="case-study-box foodorder-architecture">
+        <h4>Struktur Proyek</h4>
+        <pre><code>com.example.tugas11/
+├── data/model/FoodModels.kt
+├── viewmodel/FoodOrderViewModel.kt
+├── ui/screens/
+│   ├── HomeScreen.kt
+│   ├── CartScreen.kt
+│   ├── ProductDetailScreen.kt
+│   ├── FavoritesScreen.kt
+│   ├── ProfileScreen.kt
+│   ├── CheckoutScreen.kt
+│   └── OrderSuccessScreen.kt
+├── ui/theme/
+│   ├── Color.kt
+│   ├── Theme.kt
+│   └── Type.kt
+└── MainActivity.kt</code></pre>
+      </div>
+
+      <details class="code-file">
+        <summary>Ringkasan Model Data & State</summary>
+        <pre class="code-content"><code>data class FoodItem(
+    val id: String,
+    val name: String,
+    val category: String,
+    val price: Double,
+    val rating: Double,
+    val description: String,
+    val imageUrl: String = ""
+)
+
+data class CartItem(
+    val foodItem: FoodItem,
+    val quantity: Int = 1
+)
+
+// FoodOrderViewModel mengelola StateFlow untuk pencarian,
+// kategori terpilih, item keranjang, dan ID menu favorit.
+// Checkout menerima alamat pengiriman dan metode pembayaran.</code></pre>
+      </details>
+
+      <details class="code-file">
+        <summary>Ringkasan Navigasi & Layar</summary>
+        <pre class="code-content"><code>NavHost(navController = navController, startDestination = "home") {
+    composable("home") { HomeScreen(viewModel, ...) }
+    composable("cart") { CartScreen(viewModel, ...) }
+    composable("favorites") { FavoritesScreen(viewModel, ...) }
+    composable("profile") { ProfileScreen(viewModel, ...) }
+    composable("detail") { ProductDetailScreen(viewModel, ...) }
+    composable("checkout") { CheckoutScreen(viewModel, ...) }
+    composable("success") { OrderSuccessScreen(...) }
+}</code></pre>
+      </details>
+
+      <div class="case-study-box" style="margin-top: 1.5rem; margin-bottom: 0;">
+        <h4>Cara Menjalankan</h4>
+        <ol style="padding-left: 1.25rem;">
+          <li>Buka proyek Android di Android Studio.</li>
+          <li>Jalankan emulator atau hubungkan perangkat Android.</li>
+          <li>Tekan <strong>Run</strong> atau <strong>Shift + F10</strong>.</li>
+        </ol>
+      </div>
+    </section>
+    <footer>&copy; 2026 Muhammad Hisyam Nurdy. Dibuat untuk pemenuhan tugas perkuliahan.</footer>
+  </main>
+</body>
+</html>

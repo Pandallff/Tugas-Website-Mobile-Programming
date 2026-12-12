@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tugas 3: Happy Birthday App - Muhammad Hisyam Nurdy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <nav class="nav-bar">
+    <a href="../index.html" class="nav-btn">Beranda</a>
+    <a href="../tugas-01/index.html" class="nav-btn">Tugas 1</a>
+    <a href="../tugas-02/index.html" class="nav-btn">Tugas 2</a>
+    <a href="../tugas-03/index.html" class="nav-btn">Tugas 3</a>
+    <a href="../tugas-04/index.html" class="nav-btn">Tugas 4</a>
+    <a href="../tugas-05/index.html" class="nav-btn">Tugas 5</a>
+    <a href="../tugas-06/index.html" class="nav-btn">Tugas 6</a>
+    <a href="../quiz-01/index.html" class="nav-btn">Quiz 1</a>
+    <a href="../ets/index.html" class="nav-btn">ETS</a>
+    <a href="../tugas-07/index.html" class="nav-btn">Tugas 7</a>
+    <a href="../tugas-08/index.html" class="nav-btn">Tugas 8</a>
+    <a href="../tugas-09/index.html" class="nav-btn highlight">Tugas 9</a>
+    <a href="../tugas-11/index.html" class="nav-btn">Tugas 11</a>
+  </nav>
+  <main class="main-wrapper">
+    <a class="back-link" href="../index.html">&larr; Kembali ke daftar tugas</a>
+    <section class="docs-section" id="tugas3">
+      <div class="docs-header">
+        <div>
+          <div class="section-title title-dark" style="margin-bottom: 0.2rem;">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span>Dokumentasi Tugas 3: Happy Birthday App</span>
+          </div>
+          <p class="docs-subtitle">Implementasi Jetpack Compose — GreetingText & Layouting Text</p>
+        </div>
+      </div>
+
+      <div class="docs-grid">
+        <div class="preview-box">
+          <span style="font-size: 0.85rem; font-weight: 800; color: #1e293b;">Hasil Akhir UI (Preview)</span>
+          <img src="assets/tugas03-android.png" alt="Hasil Pratinjau Happy Birthday App" />
+          <span class="preview-caption">Tampilan Happy Birthday Card</span>
+        </div>
+
+        <div class="mockup-window">
+          <div class="window-bar">
+            <span class="window-dot dot-red"></span>
+            <span class="window-dot dot-yellow"></span>
+            <span class="window-dot dot-green"></span>
+            <span class="window-title">MainActivity.kt (Happy Birthday)</span>
+          </div>
+          <pre class="code-content"><code>package com.example.happybirthday
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.example.happybirthday.ui.theme.HappyBirthdayTheme
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent {
+            HappyBirthdayTheme {
+                Surface(
+                    modifier = Modifier.fillMaxSize(),
+                    color = MaterialTheme.colorScheme.background
+                ) {
+                    GreetingText(
+                        message = "Happy Birthday Sam!",
+                        from = "From Emma",
+                        modifier = Modifier.padding(8.dp)
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
+    Column(
+        verticalArrangement = Arrangement.Center,
+        modifier = modifier
+    ) {
+        Text(
+            text = message,
+            fontSize = 100.sp,
+            lineHeight = 116.sp,
+            textAlign = TextAlign.Center
+        )
+        Text(
+            text = from,
+            fontSize = 36.sp,
+            modifier = Modifier
+                .padding(16.dp)
+                .align(alignment = Alignment.End)
+        )
+    }
+}
+
+@Preview(showBackground = true, showSystemUi = true, name = "My Preview")
+@Composable
+fun BirthdayCardPreview() {
+    HappyBirthdayTheme {
+        GreetingText(
+            message = "Happy Birthday Sam!",
+            from = "From Emma"
+        )
+    }
+}</code></pre>
+        </div>
+      </div>
+    </section>
+    <footer>&copy; 2026 Muhammad Hisyam Nurdy. Dibuat untuk pemenuhan tugas perkuliahan.</footer>
+  </main>
+</body>
+</html>
