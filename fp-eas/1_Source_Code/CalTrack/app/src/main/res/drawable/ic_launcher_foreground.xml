@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon CalTrack: cincin progres kalori + daun -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M32,54 A22,22 0 0,1 54,32"
+        android:strokeColor="#42C66B"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M54,32 A22,22 0 1,1 32,54"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,64 C43,53 50,44 64,43 C65,56 57,64 45,64 Z" />
+    <path
+        android:pathData="M47,62 L58,50"
+        android:strokeColor="#087443"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FP EAS: CalTrack - Muhammad Hisyam Nurdy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <nav class="nav-bar">
+    <a href="../index.html" class="nav-btn">Beranda</a>
+    <a href="../tugas-11/index.html" class="nav-btn">Tugas 11</a>
+    <a href="index.html" class="nav-btn highlight">FP EAS</a>
+  </nav>
+  <main class="main-wrapper">
+    <a class="back-link" href="../index.html">&larr; Kembali ke daftar tugas</a>
+    <section class="docs-section" id="fp-eas">
+      <div class="docs-header">
+        <div>
+          <div class="section-title title-dark" style="margin-bottom: 0.2rem;">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+            <span>FP EAS: CalTrack</span>
+          </div>
+          <p class="docs-subtitle">Aplikasi pelacak kalori harian berbasis Android oleh Hisyam &amp; Ravy - Kelas M</p>
+        </div>
+      </div>
+
+      <div class="case-study-box">
+        <h4>Gambaran Umum</h4>
+        <p>CalTrack membantu pengguna menghitung kebutuhan kalori, mencatat makanan harian, memantau progres target, dan melihat statistik konsumsi. Data disimpan secara lokal dengan Room Database sehingga tetap tersedia saat aplikasi dibuka kembali.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h5>Onboarding & target</h5>
+          <p>Mengumpulkan profil, tingkat aktivitas, dan target untuk menghitung kebutuhan kalori harian.</p>
+        </article>
+        <article class="feature-card">
+          <h5>Dashboard harian</h5>
+          <p>Menampilkan kalori tersisa, target harian, dan ringkasan konsumsi makanan.</p>
+        </article>
+        <article class="feature-card">
+          <h5>Catatan makanan</h5>
+          <p>Menambah, mengedit, menghapus, dan meninjau riwayat makanan berdasarkan tanggal.</p>
+        </article>
+        <article class="feature-card">
+          <h5>Statistik & profil</h5>
+          <p>Memvisualisasikan konsumsi dan mengelola profil serta target kalori pengguna.</p>
+        </article>
+      </div>
+
+      <h4 style="font-size: 0.95rem; font-weight: 800; color: #0f172a; margin-bottom: 0.8rem;">Preview Antarmuka</h4>
+      <div class="foodorder-gallery">
+        <figure class="foodorder-shot">
+          <img src="Screenshots/01_Onboarding_Profil.png" alt="Onboarding profil CalTrack" loading="lazy" />
+          <figcaption>Profil Pengguna</figcaption>
+        </figure>
+        <figure class="foodorder-shot">
+          <img src="Screenshots/04_Hasil_Kalori.png" alt="Hasil perhitungan kebutuhan kalori" loading="lazy" />
+          <figcaption>Hasil Kalori</figcaption>
+        </figure>
+        <figure class="foodorder-shot">
+          <img src="Screenshots/06_Dashboard.png" alt="Dashboard utama CalTrack" loading="lazy" />
+          <figcaption>Dashboard</figcaption>
+        </figure>
+        <figure class="foodorder-shot">
+          <img src="Screenshots/08_Tambah_Makanan.png" alt="Form tambah makanan" loading="lazy" />
+          <figcaption>Tambah Makanan</figcaption>
+        </figure>
+        <figure class="foodorder-shot">
+          <img src="Screenshots/10_Riwayat_Makanan.png" alt="Riwayat makanan harian" loading="lazy" />
+          <figcaption>Riwayat Makanan</figcaption>
+        </figure>
+        <figure class="foodorder-shot">
+          <img src="Screenshots/16_Statistik.png" alt="Statistik konsumsi kalori" loading="lazy" />
+          <figcaption>Statistik</figcaption>
+        </figure>
+      </div>
+
+      <div class="case-study-box">
+        <h4>Teknologi</h4>
+        <p>Kotlin, Jetpack Compose, Material Design 3, Navigation Compose, ViewModel, Coroutines/Flow, Room Database, dan unit test.</p>
+      </div>
+
+      <div class="case-study-box">
+        <h4>Poster &amp; Berkas Proyek</h4>
+        <p>Unduh laporan, poster, source code, atau APK hasil final. Video demonstrasi tersedia melalui YouTube.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.75rem; margin-top:1rem;">
+          <a class="video-btn" href="2_Laporan/Laporan_CalTrack.pdf" download>Unduh Laporan</a>
+          <a class="video-btn" href="3_Poster/Poster_CalTrack.pdf" download>Unduh Poster PDF</a>
+          <a class="video-btn" href="1_Source_Code/caltrack_fix.zip" download>Unduh Source Code</a>
+          <a class="video-btn" href="5_APK/caltrack_fix.apk" download>Unduh APK</a>
+          <a class="video-btn" href="https://youtu.be/aEn9URJ1adE" target="_blank" rel="noopener noreferrer">Tonton Demo</a>
+        </div>
+      </div>
+
+      <div class="case-study-box" style="margin-bottom:0;">
+        <h4>Poster CalTrack</h4>
+        <img src="3_Poster/Poster_CalTrack.png" alt="Poster proyek CalTrack" style="display:block; width:100%; max-width:720px; height:auto; margin:1rem auto 0; border-radius:12px;" loading="lazy" />
+      </div>
+    </section>
+    <footer>&copy; 2026 Muhammad Hisyam Nurdy. Dibuat untuk pemenuhan tugas perkuliahan.</footer>
+  </main>
+</body>
+</html>
